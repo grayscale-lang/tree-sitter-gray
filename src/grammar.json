@@ -3795,6 +3795,10 @@
                     {
                       "type": "SYMBOL",
                       "name": "identifier"
+                    },
+                    {
+                      "type": "SYMBOL",
+                      "name": "qualified_constant"
                     }
                   ]
                 }
@@ -3808,6 +3812,23 @@
         {
           "type": "STRING",
           "value": "]"
+        }
+      ]
+    },
+    "qualified_constant": {
+      "type": "SEQ",
+      "members": [
+        {
+          "type": "SYMBOL",
+          "name": "identifier"
+        },
+        {
+          "type": "STRING",
+          "value": "."
+        },
+        {
+          "type": "SYMBOL",
+          "name": "identifier"
         }
       ]
     },

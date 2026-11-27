@@ -367,6 +367,43 @@ do main() {
         (array_literal)))))
 
 ============================================
+Module constant as an array size
+============================================
+
+const VALUES [i64, lib.MAX] = {1}
+
+const S struct {
+    items [i64, lib.MAX]
+}
+
+---
+
+(source_file
+  (variable_declaration
+    (identifier)
+    (type
+      (array_type
+        (type
+          (primitive_type))
+        (qualified_constant
+          (identifier)
+          (identifier))))
+    (array_literal
+      (number
+        (integer))))
+  (struct_declaration
+    (identifier)
+    (field_declaration
+      (identifier)
+      (type
+        (array_type
+          (type
+            (primitive_type))
+          (qualified_constant
+            (identifier)
+            (identifier)))))))
+
+============================================
 Named array size and new with composite type
 ============================================
 

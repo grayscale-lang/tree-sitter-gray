@@ -661,9 +661,12 @@ module.exports = grammar({
     array_type: $ => seq(
       '[',
       $.type,
-      optional(seq(',', choice($.integer, $.identifier))),
+      optional(seq(',', choice($.integer, $.identifier, $.qualified_constant))),
       ']',
     ),
+
+    // Module-qualified constant as an array size: [i64, lib.MAX]
+    qualified_constant: $ => seq($.identifier, '.', $.identifier),
 
     // The `map` keyword is optional in type position: [K:V] == map[K:V]
     map_type: $ => seq(
