@@ -12,7 +12,7 @@
       "name": "gray",
       "scope": "source.gray",
       "path": ".",
-      "file-types": ["gray"]
+      "file-types": ["gray", "grayscale"]
     }
   ]
 }

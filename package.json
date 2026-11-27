@@ -24,7 +24,8 @@
     {
       "scope": "source.gray",
       "file-types": [
-        "gray"
+        "gray",
+        "grayscale"
       ],
       "injection-regex": "^gray$"
     }
