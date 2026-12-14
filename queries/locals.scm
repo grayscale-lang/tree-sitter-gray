@@ -7,6 +7,8 @@
 ; Scopes
 (function_declaration) @local.scope
 (block) @local.scope
+(for_statement) @local.scope
+(for_each_statement) @local.scope
 
 ; Definitions
 (parameter
@@ -15,8 +17,22 @@
 (function_declaration
   name: (identifier) @local.definition)
 
+; Names come before "=" or a type; identifiers after them are values.
 (variable_declaration
-  (identifier) @local.definition)
+  (identifier) @local.definition
+  "=")
+
+(variable_declaration
+  (identifier) @local.definition
+  (type))
+
+(for_statement
+  (identifier) @local.definition
+  "in")
+
+(for_each_statement
+  (identifier) @local.definition
+  "in")
 
 (field_declaration
   name: (identifier) @local.definition)

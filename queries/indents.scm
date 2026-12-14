@@ -17,6 +17,7 @@
   (array_literal)
   (map_literal)
   (struct_literal)
+  (when_statement)
   (attribute_list)
 ] @indent.begin
 
@@ -27,6 +28,9 @@
   "}" @indent.branch)
 
 (enum_declaration
+  "}" @indent.branch)
+
+(when_statement
   "}" @indent.branch)
 
 (array_literal
