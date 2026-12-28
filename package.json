@@ -11,7 +11,7 @@
   "author": "Marshall Burns",
   "license": "MIT",
   "dependencies": {
-    "nan": "^2.17.0"
+    "nan": "^2.30.0"
   },
   "devDependencies": {
     "tree-sitter-cli": "^0.26.3"
